@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: Accueilo 1.0.0\n"
+
+msgid "Accueilo"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Accueilo – your online receptionist"
+msgstr ""
+
+msgid "Visitors write to you in the evening, at weekends or while you are busy… and leave if nobody answers. Accueilo answers them instantly, 24/7, sends you their details by email and, with the Appointments plan, books the appointment directly in your calendar."
+msgstr ""
+
+msgid "No assistant yet?"
+msgstr ""
+
+msgid "Start your 14-day free trial (no credit card). We prepare your assistant from your website and email you your personal key."
+msgstr ""
+
+msgid "Start my free trial"
+msgstr ""
+
+msgid "Your assistant is active: the chat bubble appears at the bottom right of every page of your site."
+msgstr ""
+
+msgid "Assistant key"
+msgstr ""
+
+msgid "e.g. my-bakery"
+msgstr ""
+
+msgid "The key from your Accueilo welcome email (the data-key value)."
+msgstr ""
+
+msgid "Credit link"
+msgstr ""
+
+msgid "Show a small \"Powered by Accueilo\" link under the chat (optional)."
+msgstr ""
+
+msgid "Questions? Write to us at contact@accueilo.com – reply within 24 business hours."
+msgstr ""
+
+msgid "Accueilo is installed. Add your assistant key to show the chat on your site."
+msgstr ""
+
+msgid "Open settings"
+msgstr ""
+

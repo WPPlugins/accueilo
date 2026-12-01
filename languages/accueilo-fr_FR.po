@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_FR\n"
+"Project-Id-Version: Accueilo 1.0.0\n"
+
+msgid "Accueilo"
+msgstr "Accueilo"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Accueilo – your online receptionist"
+msgstr "Accueilo – votre hôtesse d'accueil en ligne"
+
+msgid "Visitors write to you in the evening, at weekends or while you are busy… and leave if nobody answers. Accueilo answers them instantly, 24/7, sends you their details by email and, with the Appointments plan, books the appointment directly in your calendar."
+msgstr "Vos clients vous écrivent le soir, le week-end ou pendant que vous êtes occupé… et partent si personne ne répond. Accueilo leur répond tout de suite, 24 h/24, vous envoie leurs coordonnées par e-mail et, avec la formule Rendez-vous, prend le rendez-vous directement dans votre planning."
+
+msgid "No assistant yet?"
+msgstr "Pas encore d'assistant ?"
+
+msgid "Start your 14-day free trial (no credit card). We prepare your assistant from your website and email you your personal key."
+msgstr "Démarrez votre essai gratuit de 14 jours (sans carte bancaire). Nous préparons votre assistant à partir de votre site et vous envoyons votre clé personnelle par e-mail."
+
+msgid "Start my free trial"
+msgstr "Démarrer mon essai gratuit"
+
+msgid "Your assistant is active: the chat bubble appears at the bottom right of every page of your site."
+msgstr "Votre assistant est actif : la bulle apparaît en bas à droite de toutes les pages de votre site."
+
+msgid "Assistant key"
+msgstr "Clé de l'assistant"
+
+msgid "e.g. my-bakery"
+msgstr "ex. ma-boulangerie"
+
+msgid "The key from your Accueilo welcome email (the data-key value)."
+msgstr "La clé indiquée dans votre e-mail de bienvenue Accueilo (la valeur data-key)."
+
+msgid "Credit link"
+msgstr "Lien de mention"
+
+msgid "Show a small \"Powered by Accueilo\" link under the chat (optional)."
+msgstr "Afficher un petit lien « Propulsé par Accueilo » sous la discussion (facultatif)."
+
+msgid "Questions? Write to us at contact@accueilo.com – reply within 24 business hours."
+msgstr "Une question ? Écrivez-nous à contact@accueilo.com – réponse sous 24 h ouvrées."
+
+msgid "Accueilo is installed. Add your assistant key to show the chat on your site."
+msgstr "Accueilo est installé. Ajoutez la clé de votre assistant pour afficher la bulle sur votre site."
+
+msgid "Open settings"
+msgstr "Ouvrir les réglages"
+
